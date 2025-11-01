@@ -1,0 +1,18 @@
+.main{
+   
+    /* gap : 10px; */
+    max-width: 400px;
+    margin: 0 30px 0 30px;
+  
+
+}
+
+.sheet{
+    display: flex;
+    
+    
+}
+.root{
+    display: flex;
+     max-width: 1000px;
+}

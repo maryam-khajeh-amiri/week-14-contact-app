@@ -1,0 +1,6 @@
+.modal{
+    background-color: rgb(115, 152, 184);
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
